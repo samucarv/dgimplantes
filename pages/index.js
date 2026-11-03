@@ -180,7 +180,7 @@ export default function Home() {
               <td class="text-danger">-01:16</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-danger">06:24</td>
+              <td class="text-danger">-06:24</td>
             </tr>
 
             <tr>
