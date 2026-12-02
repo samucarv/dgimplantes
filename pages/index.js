@@ -59,112 +59,98 @@ export default function Home() {
               <th scope="row" class="text-start">
                 ALINE
               </th>
-              <td class="text-danger">-01:36</td>
-              <td class="text-danger">-01:20</td>
-              <td class="text-success">01:44</td>
-              <td class="text-danger">-02:34</td>
-              <td class="text-success">04:10</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">00:24</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">04:13</td>
+              <td>00:00</td>
+              <td class="text-success">04:13</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 EMILLY
               </th>
-              <td class="text-success">14:49</td>
-              <td class="text-success">07:59</td>
-              <td class="text-success">06:07</td>
-              <td class="text-success">08:03</td>
-              <td class="text-danger">-06:02</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">30:56</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">01:04</td>
+              <td>00:00</td>
+              <td class="text-success">01:04</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 GIOVANA
               </th>
-              <td class="text-success">18:12</td>
-              <td class="text-danger">-03:38</td>
-              <td class="text-success">07:26</td>
-              <td class="text-success">08:56</td>
-              <td class="text-success">07:18</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">38:14</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">01:21</td>
+              <td>00:00</td>
+              <td class="text-success">01:21</td>
             </tr>    
-
-            <tr>
-              <th scope="row" class="text-start">
-                IZADORA
-              </th>
-              <td class="text-success">28:42</td>
-              <td class="text-danger">-00:28</td>
-              <td class="text-success">02:17</td>
-              <td class="text-danger">-04:57</td>
-              <td class="text-danger">-00:44</td>
-              <td>00:00</td>
-              <td>00:00</td>
-              <td class="text-success">24:50</td>
-            </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 JUSCILEIDE
               </th>
-              <td class="text-success">08:36</td>
-              <td class="text-danger">-01:02</td>
-              <td class="text-danger">-01:06</td>
-              <td class="text-danger">-01:12</td>
-              <td class="text-danger">-03:09</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">02:07</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">01:03</td>
+              <td>00:00</td>
+              <td class="text-success">01:03</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 MARCELA
               </th>
-              <td class="text-danger">-59:21</td>
-              <td class="text-success">15:01</td>
-              <td class="text-success">05:48</td>
-              <td class="text-success">21:44</td>
-              <td class="text-success">17:15</td>
+             <td>00:00</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">00:24</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">09:25</td>
+              <td>00:00</td>
+              <td class="text-success">09:25</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 MARIA BEATRIZ
               </th>
+             <td>00:00</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">07:10</td>
-              <td class="text-success">08:23</td>
-              <td class="text-danger">-01:01</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">14:32</td>
+              <td class="text-danger">-01:41</td>
+              <td>00:00</td>
+              <td class="text-danger">-01:41</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 MARIA DE LOURDES
               </th>
-              <td class="text-success">21:51</td>
-              <td class="text-danger">-00:25</td>
-              <td class="text-danger">-00:28</td>
-              <td class="text-success">02:48</td>
-              <td class="text-success">02:04</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">25:50</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">00:36</td>
+              <td>00:00</td>
+              <td class="text-success">00:36</td>
             </tr>
 
       
@@ -173,42 +159,42 @@ export default function Home() {
               <th scope="row" class="text-start">
                 MARIA EDUARDA
               </th>
-              <td class="text-success">04:21</td>
-              <td class="text-danger">-01:58</td>
-              <td class="text-success">01:40</td>
-              <td class="text-danger">-09:11</td>
-              <td class="text-danger">-01:16</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-danger">-06:24</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">00:34</td>
+              <td>00:00</td>
+              <td class="text-success">00:34</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 MONICA
               </th>
-              <td class="text-danger">-08:02</td>
-              <td class="text-success">08:57</td>
-              <td class="text-success">02:13</td>
-              <td class="text-success">09:22</td>
-              <td class="text-success">04:57</td>
+             <td>00:00</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">17:27</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">16:13</td>
+              <td>00:00</td>
+              <td class="text-success">16:13</td>
             </tr>
 
             <tr>
               <th scope="row" class="text-start">
                 PAULA MICHELLE
               </th>
-              <td class="text-success">05:55</td>
-              <td class="text-success">08:08</td>
-              <td class="text-success">12:57</td>
-              <td class="text-danger">-15:30</td>
-              <td class="text-danger">-04:11</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">07:19</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">10:52</td>
+              <td>00:00</td>
+              <td class="text-success">10:52</td>
             </tr>
 
             <tr>
@@ -218,11 +204,11 @@ export default function Home() {
               <td>00:00</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-danger">-00:09</td>
-              <td class="text-danger">-02:14</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-danger">-02:23</td>
+              <td class="text-success">02:16</td>
+              <td>00:00</td>
+              <td class="text-success">02:16</td>
             </tr>
 
 
@@ -230,14 +216,14 @@ export default function Home() {
               <th scope="row" class="text-start">
                 SYGRID
               </th>
-              <td class="text-danger">-05:05</td>
-              <td class="text-success">08:09</td>
-              <td class="text-success">02:34</td>
-              <td class="text-danger">-03:09</td>
-              <td class="text-success">05:30</td>
               <td>00:00</td>
               <td>00:00</td>
-              <td class="text-success">07:59</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td>00:00</td>
+              <td class="text-success">03:15</td>
+              <td>00:00</td>
+              <td class="text-success">03:15</td>
             </tr>
 
 
@@ -247,7 +233,7 @@ export default function Home() {
         
 
 
-        <p>Atualizado em 03/11/2026</p>
+        <p>Atualizado em 02/12/2026</p>
 
         <script
           src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
